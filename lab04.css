@@ -15,4 +15,5 @@ table, th, td {
     border-style: double;
     border: 2px solid black;
 }
-*{margin: 10;}
+*{margin: 10pt;}
+#images {text-align: center;}

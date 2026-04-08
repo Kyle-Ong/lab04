@@ -14,12 +14,12 @@
    <header>
      <h1>HTML 5 Structure and Content Elements with some CSS</h1>
      <nav>
-         <a href="#headings">Heading and Paragraphs</a> 
-         <a href="#sc">Special Characters</a> 
-         <a href="#lists">Lists</a> 
-         <a href="#tables">Tables</a>
-         <a href="#images">Images</a>
-         <a href="#hyperlinks">Hyperlinks</a>
+         <a id="a" href="#headings">Heading and Paragraphs</a> 
+         <a id="a" href="#sc">Special Characters</a> 
+         <a id="a" href="#lists">Lists</a> 
+         <a id="a" href="#tables">Tables</a>
+         <a id="a" href="#images">Images</a>
+         <a id="a" href="#hyperlinks">Hyperlinks</a>
       </nav>
       <hr />
    </header>
@@ -27,11 +27,11 @@
    <article>   
    <h2>HTML5 Basic Elements</h2> 
       <aside>
-         <p>HTML page without CCS styling looks a bit boring!!</p>
+         <p id="para1">HTML page without CCS styling looks a bit boring!!</p>
       </aside>
       <h2 id="headings">Headings and Paragraphs </h2>
       <p>Headings and paragraphs are BLOCK elements</p>
-      <h3>Headings</h3>
+      <h3 id="Headings">Headings</h3>
       <p>There are 6 levels of heading. Headings are logical marked. Do not skip levels. If you want to change the size of a heading, don't change its level - change the CSS.</p>
       <h3>Paragraphs</h3>
       <p>Paragraphs contain the body text of a web page. You cannot put another block element inside a paragraph.</p>
@@ -68,7 +68,7 @@
       <ol>
          <li>First item</li>
          <li>Second item
-            <ul>
+            <ul class="b">
                <li>First sub-item</li>
                <li>Second sub-item</li>
                <li>Third sub-item</li>
@@ -122,7 +122,7 @@
 	  
       <h2 id="images">Images</h2>
       <p>This thumbnail image is used as a hyperlink to a larger version of the image</p>
-      <a href="images/mycat.jpg">  <img src="images/mycat_small.jpg" alt="Photo of my cat" title="Filesize 222kb " /></a>
+      <a href="images/mycat.jpg">  <img src="mycat_small.jpg" alt="Photo of my cat" title="Filesize 222kb " /></a>
 
       
       <hr />
